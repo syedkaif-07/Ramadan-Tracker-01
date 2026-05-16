@@ -24,3 +24,14 @@ button {
   border: none;
   cursor: pointer;
 }
+
+body.dark {
+    background-color: #dbeafe;
+    color: #111827;
+}
+
+
+body.dark .sidebar {
+    background-color: #bfdbfe;
+    color: #111827;
+}

@@ -27,13 +27,12 @@ function AddSidebar({ menuOpen }) {
 
         <div
             className={`
-     sidebar h-full  
-    fixed top-0 left-0 z-50 w-80
-    transform transition-transform duration-300
-    ${menuOpen ? "translate-x-0" : "-translate-x-full"}
-    : lg:translate-x-0 : lg:block
-    
-  `}
+  sidebar h-full fixed top-0 left-0 z-50 w-80
+  border-r border-gray-300
+  transform transition-transform duration-300
+  ${menuOpen ? "translate-x-0" : "-translate-x-full"}
+  lg:translate-x-0 lg:block
+`}
         >
             <h2 className="p-4 text-2xl font-bold border-b border-gray-200"><span>🌙</span> Ibadah<span className='text-green-600'>Tracker</span></h2>
 
