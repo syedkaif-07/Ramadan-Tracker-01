@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+/* Light Mode */
+/* Light Mode */
+/* Light Mode */
+
+/* Purple Dark Theme */
+/* Navy Blue Theme */
+/* Light Blue Theme */
+body.dark {
+    background-color: #dbeafe;
+    color: #111827;
+}
+
+body.dark .sidebar {
+    background-color: #bfdbfe;
+    color: #111827;
+}
